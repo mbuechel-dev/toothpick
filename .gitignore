@@ -205,3 +205,17 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Toothpick output files
+output/
+output*/
+output_demo/
+cache/
+*.gpx
+*.geojson
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

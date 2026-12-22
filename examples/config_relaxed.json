@@ -1,0 +1,42 @@
+{
+  "speed_threshold_kmh": 120,
+  "always_flag_tunnels": true,
+  "safe_road_types": [
+    "cycleway",
+    "path",
+    "footway",
+    "pedestrian",
+    "track",
+    "service",
+    "residential",
+    "living_street",
+    "unclassified",
+    "tertiary",
+    "tertiary_link",
+    "secondary",
+    "secondary_link"
+  ],
+  "requires_cycling_infra": [
+    "motorway",
+    "motorway_link",
+    "trunk",
+    "trunk_link"
+  ],
+  "acceptable_infra": [
+    "cycleway",
+    "lane",
+    "track",
+    "shared_lane",
+    "shoulder",
+    "no"
+  ],
+  "safety_tags": {
+    "bicycle": ["designated", "yes"],
+    "bicycle_road": ["yes"],
+    "cyclestreet": ["yes"]
+  },
+  "danger_tags": {
+    "bicycle": ["no", "dismount"],
+    "motor_vehicle": ["designated"]
+  }
+}
